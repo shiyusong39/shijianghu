@@ -1,0 +1,91 @@
+{
+  "id": "dufu",
+  "kind": "poet",
+  "volume": "vol-junior",
+  "order": 1,
+  "name": "杜甫",
+  "subtitle": "诗圣 · 唐",
+  "summary": "杜甫一生辗转，诗随人走。从泰山之巅到岳阳楼上，五关走完他的后半生。课标里小学、初中、高中三个学段都选了他的诗。",
+  "poets": ["dufu"],
+  "requires": [],
+  "stages": [
+    {
+      "id": "dufu-1",
+      "name": "青年壮游",
+      "period": "736年 · 齐赵",
+      "intro": "开元二十四年，二十四岁的杜甫在齐赵一带漫游，登泰山而写下《望岳》。这是他现存最早的诗作之一，满纸少年气。",
+      "level": "junior",
+      "poems": ["dufu-wangyue"],
+      "modes": ["next-line"],
+      "enemy": { "name": "齐鲁群山", "hp": 5, "attack": 1 }
+    },
+    {
+      "id": "dufu-2",
+      "name": "国破春望",
+      "period": "757年 · 长安",
+      "intro": "至德二载春，安史之乱正烈，杜甫被困沦陷的长安。春望京城，草木深深，家书难得。",
+      "level": "junior",
+      "poems": ["dufu-chunwang"],
+      "modes": ["next-line"],
+      "enemy": { "name": "烽火", "hp": 5, "attack": 1 }
+    },
+    {
+      "id": "dufu-3",
+      "name": "草堂春晓",
+      "period": "760—764年 · 成都",
+      "intro": "乾元二年冬，杜甫辗转到成都，次年春在浣花溪畔建成草堂。这几年是他后半生难得的安稳时光，笔下满是春意。这一关是小学必背。",
+      "level": "primary",
+      "poems": ["dufu-chunye-xiyu", "dufu-jueju-huangli", "dufu-jueju-chiri", "dufu-jiangpan"],
+      "modes": ["next-line"],
+      "enemy": { "name": "锦官春雨", "hp": 10, "attack": 1 }
+    },
+    {
+      "id": "dufu-4",
+      "name": "草堂悲歌",
+      "period": "760—761年 · 成都",
+      "intro": "草堂的日子并不安稳。一场秋风卷走屋上茅草，他想到的却是天下寒士；凭吊武侯祠，他感慨的是壮志未酬。",
+      "level": "senior",
+      "poems": ["dufu-shuxiang", "dufu-kezhi", "dufu-maowu"],
+      "modes": ["next-line"],
+      "questionCount": 14,
+      "timeLimitMs": 14000,
+      "perfectWindowMs": 7000,
+      "enemy": { "name": "秋风", "hp": 10, "attack": 1 }
+    },
+    {
+      "id": "dufu-5",
+      "name": "夔州登高",
+      "period": "767—768年 · 夔州、岳阳",
+      "intro": "大历二年秋，杜甫寓居夔州，写下被明代胡应麟誉为“古今七言律第一”的《登高》。次年冬天，他登上岳阳楼，已是一身老病。",
+      "level": "senior",
+      "poems": ["dufu-denggao", "dufu-dengyueyanglou"],
+      "modes": ["next-line"],
+      "enemy": { "name": "猿啸", "hp": 8, "attack": 1 }
+    },
+    {
+      "id": "dufu-boss",
+      "name": "对决 · 诗圣",
+      "intro": "从泰山之巅到岳阳楼上，杜甫的一生都在诗里。这一战混合他各期的名句，既要顺接，也要倒接。",
+      "level": "senior",
+      "type": "boss",
+      "poems": [
+        "dufu-wangyue",
+        "dufu-chunwang",
+        "dufu-chunye-xiyu",
+        "dufu-jueju-huangli",
+        "dufu-jueju-chiri",
+        "dufu-jiangpan",
+        "dufu-shuxiang",
+        "dufu-kezhi",
+        "dufu-maowu",
+        "dufu-denggao",
+        "dufu-dengyueyanglou"
+      ],
+      "modes": ["next-line", "prev-line"],
+      "questionCount": 16,
+      "timeLimitMs": 12000,
+      "perfectWindowMs": 6000,
+      "enemy": { "name": "诗圣", "hp": 12, "attack": 1 }
+    }
+  ]
+}

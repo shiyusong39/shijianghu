@@ -1,0 +1,42 @@
+[
+  {
+    "id": "yw-2022-1-6",
+    "title": "义务教育语文课程标准（2022年版）优秀诗文背诵推荐篇目 · 1~6年级",
+    "publisher": "中华人民共和国教育部",
+    "year": 2022,
+    "count": 75,
+    "secondaryUrl": "https://edu.sina.cn/zxx/zxxzx/2022-05-06/detail-imcwiwst5861612.d.html",
+    "verification": {
+      "status": "secondary-source",
+      "checkedAt": "2026-12-30",
+      "note": "已对照“首都教育”发布的完整篇目名单（新浪教育转载）逐条核对；发布前需补对照教育部官网 PDF 原文。"
+    }
+  },
+  {
+    "id": "yw-2022-7-9",
+    "title": "义务教育语文课程标准（2022年版）优秀诗文背诵推荐篇目 · 7~9年级",
+    "publisher": "中华人民共和国教育部",
+    "year": 2022,
+    "count": 60,
+    "secondaryUrl": "https://edu.sina.cn/zxx/zxxzx/2022-05-06/detail-imcwiwst5861612.d.html",
+    "verification": {
+      "status": "secondary-source",
+      "checkedAt": "2026-12-30",
+      "note": "已对照“首都教育”发布的完整篇目名单（新浪教育转载）逐条核对；发布前需补对照教育部官网 PDF 原文。"
+    }
+  },
+  {
+    "id": "gz-2017-scq",
+    "title": "普通高中语文课程标准（2017年版）古诗文背诵推荐篇目 · 诗词曲",
+    "publisher": "中华人民共和国教育部",
+    "year": 2017,
+    "count": 40,
+    "officialUrl": "https://www.ictr.edu.cn/Uploads/File/2022/04/28/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E8%AF%AD%E6%96%87%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%EF%BC%882017%E5%B9%B4%E7%89%88%EF%BC%89.20220428174646.pdf",
+    "secondaryUrl": "https://zhuanlan.zhihu.com/p/492587178",
+    "verification": {
+      "status": "secondary-source",
+      "checkedAt": "2026-12-30",
+      "note": "依据网络整理版目录，诗词曲部分为 40 首；序号尚未对照官方 PDF，引用序号前必须核对。"
+    }
+  }
+]

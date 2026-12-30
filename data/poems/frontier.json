@@ -1,0 +1,195 @@
+[
+  {
+    "id": "wangchangling-chusai",
+    "title": "出塞",
+    "author": "wangchangling",
+    "dynasty": "唐",
+    "genre": "shi",
+    "form": "七言绝句",
+    "stanzas": [["秦时明月汉时关", "万里长征人未还", "但使龙城飞将在", "不教胡马度阴山"]],
+    "source": { "kind": "curriculum", "list": "yw-2022-1-6", "ordinal": 12 },
+    "tags": ["边塞", "明月"],
+    "variants": [{ "at": "但使龙城飞将在", "alt": "但使卢城飞将在", "note": "教材用“龙城”" }],
+    "textVerification": {
+      "status": "verified",
+      "checkedAt": "2026-12-30",
+      "checkedAgainst": "统编版语文四年级上册；古诗文网",
+      "referenceUrl": "https://www.guwendao.net/shiwenv_b9e14c6e09aa.aspx"
+    }
+  },
+  {
+    "id": "wangzhihuan-liangzhou",
+    "title": "凉州词",
+    "author": "wangzhihuan",
+    "dynasty": "唐",
+    "genre": "shi",
+    "form": "七言绝句",
+    "stanzas": [["黄河远上白云间", "一片孤城万仞山", "羌笛何须怨杨柳", "春风不度玉门关"]],
+    "source": { "kind": "curriculum", "list": "yw-2022-1-6", "ordinal": 8 },
+    "tags": ["边塞", "孤城"],
+    "textVerification": {
+      "status": "secondary-source",
+      "checkedAt": "2026-12-30",
+      "checkedAgainst": "古诗文网",
+      "referenceUrl": "https://www.guwendao.net/shiwenv_3963afd966bc.aspx"
+    }
+  },
+  {
+    "id": "wanghan-liangzhou",
+    "title": "凉州词",
+    "author": "wanghan",
+    "dynasty": "唐",
+    "genre": "shi",
+    "form": "七言绝句",
+    "stanzas": [["葡萄美酒夜光杯", "欲饮琵琶马上催", "醉卧沙场君莫笑", "古来征战几人回"]],
+    "source": { "kind": "curriculum", "list": "yw-2022-1-6", "ordinal": 11 },
+    "tags": ["边塞", "宴饮"],
+    "textVerification": {
+      "status": "verified",
+      "checkedAt": "2026-12-30",
+      "checkedAgainst": "统编版语文四年级上册；古诗文网",
+      "referenceUrl": "https://www.guwendao.net/shiwenv_9312f5349cd7.aspx"
+    }
+  },
+  {
+    "id": "lulun-saixiaqu",
+    "title": "塞下曲",
+    "author": "lulun",
+    "dynasty": "唐",
+    "genre": "shi",
+    "form": "五言绝句",
+    "stanzas": [["月黑雁飞高", "单于夜遁逃", "欲将轻骑逐", "大雪满弓刀"]],
+    "source": { "kind": "curriculum", "list": "yw-2022-1-6", "ordinal": 32 },
+    "tags": ["边塞", "雪"],
+    "textVerification": {
+      "status": "verified",
+      "checkedAt": "2026-12-30",
+      "checkedAgainst": "统编版语文四年级下册；古诗文网",
+      "referenceUrl": "https://www.guwendao.net/shiwenv_9a9463173105.aspx"
+    }
+  },
+  {
+    "id": "wangwei-shizhisaishang",
+    "title": "使至塞上",
+    "author": "wangwei",
+    "dynasty": "唐",
+    "genre": "shi",
+    "form": "五言律诗",
+    "stanzas": [
+      [
+        "单车欲问边",
+        "属国过居延",
+        "征蓬出汉塞",
+        "归雁入胡天",
+        "大漠孤烟直",
+        "长河落日圆",
+        "萧关逢候骑",
+        "都护在燕然"
+      ]
+    ],
+    "source": { "kind": "curriculum", "list": "yw-2022-7-9", "ordinal": 10 },
+    "tags": ["边塞", "大漠"],
+    "textVerification": {
+      "status": "verified",
+      "checkedAt": "2026-12-30",
+      "checkedAgainst": "统编版语文八年级上册；古诗文网",
+      "referenceUrl": "https://www.guwendao.net/shiwenv_eae647c5c110.aspx"
+    }
+  },
+  {
+    "id": "lihe-yanmen",
+    "title": "雁门太守行",
+    "author": "lihe",
+    "dynasty": "唐",
+    "genre": "shi",
+    "form": "七言古诗",
+    "stanzas": [
+      [
+        "黑云压城城欲摧",
+        "甲光向日金鳞开",
+        "角声满天秋色里",
+        "塞上燕脂凝夜紫",
+        "半卷红旗临易水",
+        "霜重鼓寒声不起",
+        "报君黄金台上意",
+        "提携玉龙为君死"
+      ]
+    ],
+    "source": { "kind": "curriculum", "list": "yw-2022-7-9", "ordinal": 21 },
+    "tags": ["边塞", "雁门"],
+    "variants": [
+      { "at": "甲光向日金鳞开", "alt": "甲光向月金鳞开", "note": "教材用“向日”" },
+      { "at": "塞上燕脂凝夜紫", "alt": "塞土燕脂凝夜紫", "note": "教材用“塞上”" }
+    ],
+    "textVerification": {
+      "status": "verified",
+      "checkedAt": "2026-12-30",
+      "checkedAgainst": "统编版语文八年级上册；古诗文网",
+      "referenceUrl": "https://www.guwendao.net/shiwenv_a60e7fd3031b.aspx"
+    }
+  },
+  {
+    "id": "censhen-baixuege",
+    "title": "白雪歌送武判官归京",
+    "author": "censhen",
+    "dynasty": "唐",
+    "genre": "shi",
+    "form": "歌行体",
+    "stanzas": [
+      [
+        "北风卷地白草折",
+        "胡天八月即飞雪",
+        "忽如一夜春风来",
+        "千树万树梨花开",
+        "散入珠帘湿罗幕",
+        "狐裘不暖锦衾薄",
+        "将军角弓不得控",
+        "都护铁衣冷难着",
+        "瀚海阑干百丈冰",
+        "愁云惨淡万里凝",
+        "中军置酒饮归客",
+        "胡琴琵琶与羌笛",
+        "纷纷暮雪下辕门",
+        "风掣红旗冻不翻",
+        "轮台东门送君去",
+        "去时雪满天山路",
+        "山回路转不见君",
+        "雪上空留马行处"
+      ]
+    ],
+    "source": { "kind": "curriculum", "list": "yw-2022-7-9", "ordinal": 17 },
+    "tags": ["边塞", "雪", "送别"],
+    "variants": [
+      { "at": "将军角弓不得控", "alt": "将军雕弓不得控" },
+      { "at": "都护铁衣冷难着", "alt": "都护铁衣冷犹著", "note": "教材用“冷难着”" },
+      { "at": "瀚海阑干百丈冰", "alt": "瀚海阑干千尺冰" }
+    ],
+    "textVerification": {
+      "status": "verified",
+      "checkedAt": "2026-12-30",
+      "checkedAgainst": "统编版语文九年级下册；古诗文网",
+      "referenceUrl": "https://www.guwendao.net/shiwenv_444df93c9bdf.aspx"
+    }
+  },
+  {
+    "id": "fanyanwen-yujiaao",
+    "title": "渔家傲",
+    "subtitle": "秋思",
+    "tune": "渔家傲",
+    "author": "fanyanwen",
+    "dynasty": "北宋",
+    "genre": "ci",
+    "stanzas": [
+      ["塞下秋来风景异", "衡阳雁去无留意", "四面边声连角起", "千嶂里", "长烟落日孤城闭"],
+      ["浊酒一杯家万里", "燕然未勒归无计", "羌管悠悠霜满地", "人不寐", "将军白发征夫泪"]
+    ],
+    "source": { "kind": "curriculum", "list": "yw-2022-7-9", "ordinal": 27 },
+    "tags": ["边塞", "词", "思乡"],
+    "textVerification": {
+      "status": "verified",
+      "checkedAt": "2026-12-30",
+      "checkedAgainst": "统编版语文九年级下册；古诗文网",
+      "referenceUrl": "https://www.guwendao.net/shiwenv_76a124fc2fb8.aspx"
+    }
+  }
+]

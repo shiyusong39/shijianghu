@@ -1,0 +1,60 @@
+[
+  {
+    "id": "dufu",
+    "name": "杜甫",
+    "dynasty": "唐",
+    "honorific": "诗圣",
+    "bio": "字子美，自号少陵野老。其诗沉郁顿挫，被称为“诗史”。"
+  },
+  {
+    "id": "wangchangling",
+    "name": "王昌龄",
+    "dynasty": "唐",
+    "honorific": "七绝圣手",
+    "bio": "字少伯，尤擅七绝，边塞诗气势雄浑。"
+  },
+  {
+    "id": "wangzhihuan",
+    "name": "王之涣",
+    "dynasty": "唐",
+    "bio": "字季凌，存诗仅六首，却首首名篇。"
+  },
+  {
+    "id": "wanghan",
+    "name": "王翰",
+    "dynasty": "唐",
+    "bio": "字子羽，边塞诗豪放不羁。"
+  },
+  {
+    "id": "lulun",
+    "name": "卢纶",
+    "dynasty": "唐",
+    "bio": "字允言，“大历十才子”之一。"
+  },
+  {
+    "id": "wangwei",
+    "name": "王维",
+    "dynasty": "唐",
+    "honorific": "诗佛",
+    "bio": "字摩诘，诗中有画，画中有诗。"
+  },
+  {
+    "id": "censhen",
+    "name": "岑参",
+    "dynasty": "唐",
+    "bio": "盛唐边塞诗代表，两次出塞，诗风奇峭。"
+  },
+  {
+    "id": "lihe",
+    "name": "李贺",
+    "dynasty": "唐",
+    "honorific": "诗鬼",
+    "bio": "字长吉，想象力诡谲，人称“诗鬼”。"
+  },
+  {
+    "id": "fanyanwen",
+    "name": "范仲淹",
+    "dynasty": "北宋",
+    "bio": "字希文，谥文正。“先天下之忧而忧，后天下之乐而乐”。"
+  }
+]

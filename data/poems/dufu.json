@@ -1,0 +1,305 @@
+[
+  {
+    "id": "dufu-wangyue",
+    "title": "望岳",
+    "author": "dufu",
+    "dynasty": "唐",
+    "genre": "shi",
+    "form": "五言古诗",
+    "stanzas": [
+      [
+        "岱宗夫如何",
+        "齐鲁青未了",
+        "造化钟神秀",
+        "阴阳割昏晓",
+        "荡胸生曾云",
+        "决眦入归鸟",
+        "会当凌绝顶",
+        "一览众山小"
+      ]
+    ],
+    "source": { "kind": "curriculum", "list": "yw-2022-7-9", "ordinal": 14 },
+    "tags": ["泰山", "壮志"],
+    "variants": [{ "at": "荡胸生曾云", "alt": "荡胸生层云", "note": "曾，同“层”；教材用“曾云”" }],
+    "textVerification": {
+      "status": "verified",
+      "checkedAt": "2026-12-30",
+      "checkedAgainst": "统编版语文七年级下册；古诗文网",
+      "referenceUrl": "https://www.guwendao.net/shiwenv_efec283b31e0.aspx"
+    }
+  },
+  {
+    "id": "dufu-chunwang",
+    "title": "春望",
+    "author": "dufu",
+    "dynasty": "唐",
+    "genre": "shi",
+    "form": "五言律诗",
+    "stanzas": [
+      [
+        "国破山河在",
+        "城春草木深",
+        "感时花溅泪",
+        "恨别鸟惊心",
+        "烽火连三月",
+        "家书抵万金",
+        "白头搔更短",
+        "浑欲不胜簪"
+      ]
+    ],
+    "source": { "kind": "curriculum", "list": "yw-2022-7-9", "ordinal": 15 },
+    "tags": ["安史之乱", "忧国"],
+    "textVerification": {
+      "status": "verified",
+      "checkedAt": "2026-12-30",
+      "checkedAgainst": "统编版语文八年级上册；古诗文网",
+      "referenceUrl": "https://www.guwendao.net/shiwenv_89d3a63c6d7f.aspx"
+    }
+  },
+  {
+    "id": "dufu-maowu",
+    "title": "茅屋为秋风所破歌",
+    "author": "dufu",
+    "dynasty": "唐",
+    "genre": "shi",
+    "form": "歌行体",
+    "stanzas": [
+      [
+        "八月秋高风怒号",
+        "卷我屋上三重茅",
+        "茅飞渡江洒江郊",
+        "高者挂罥长林梢",
+        "下者飘转沉塘坳",
+        "南村群童欺我老无力",
+        "忍能对面为盗贼",
+        "公然抱茅入竹去",
+        "唇焦口燥呼不得",
+        "归来倚杖自叹息",
+        "俄顷风定云墨色",
+        "秋天漠漠向昏黑",
+        "布衾多年冷似铁",
+        "娇儿恶卧踏里裂",
+        "床头屋漏无干处",
+        "雨脚如麻未断绝",
+        "自经丧乱少睡眠",
+        "长夜沾湿何由彻",
+        "安得广厦千万间",
+        "大庇天下寒士俱欢颜",
+        "风雨不动安如山",
+        "呜呼",
+        "何时眼前突兀见此屋",
+        "吾庐独破受冻死亦足"
+      ]
+    ],
+    "source": { "kind": "curriculum", "list": "yw-2022-7-9", "ordinal": 16 },
+    "tags": ["安史之乱", "成都草堂", "忧民"],
+    "textVerification": {
+      "status": "verified",
+      "checkedAt": "2026-12-30",
+      "checkedAgainst": "统编版语文八年级下册；古诗文网",
+      "referenceUrl": "https://www.guwendao.net/shiwenv_8e9ecc95d6a4.aspx"
+    }
+  },
+  {
+    "id": "dufu-jueju-huangli",
+    "title": "绝句",
+    "subtitle": "两个黄鹂鸣翠柳",
+    "author": "dufu",
+    "dynasty": "唐",
+    "genre": "shi",
+    "form": "七言绝句",
+    "stanzas": [["两个黄鹂鸣翠柳", "一行白鹭上青天", "窗含西岭千秋雪", "门泊东吴万里船"]],
+    "source": { "kind": "curriculum", "list": "yw-2022-1-6", "ordinal": 25 },
+    "tags": ["成都草堂", "春"],
+    "textVerification": {
+      "status": "verified",
+      "checkedAt": "2026-12-30",
+      "checkedAgainst": "统编版语文二年级下册；古诗文网",
+      "referenceUrl": "https://www.guwendao.net/shiwenv_549473b5211c.aspx"
+    }
+  },
+  {
+    "id": "dufu-chunye-xiyu",
+    "title": "春夜喜雨",
+    "author": "dufu",
+    "dynasty": "唐",
+    "genre": "shi",
+    "form": "五言律诗",
+    "stanzas": [
+      [
+        "好雨知时节",
+        "当春乃发生",
+        "随风潜入夜",
+        "润物细无声",
+        "野径云俱黑",
+        "江船火独明",
+        "晓看红湿处",
+        "花重锦官城"
+      ]
+    ],
+    "source": { "kind": "curriculum", "list": "yw-2022-1-6", "ordinal": 26 },
+    "tags": ["成都草堂", "春", "雨"],
+    "textVerification": {
+      "status": "verified",
+      "checkedAt": "2026-12-30",
+      "checkedAgainst": "统编版语文六年级下册；古诗文网",
+      "referenceUrl": "https://www.guwendao.net/shiwenv_d48451f00541.aspx"
+    }
+  },
+  {
+    "id": "dufu-jueju-chiri",
+    "title": "绝句",
+    "subtitle": "迟日江山丽",
+    "author": "dufu",
+    "dynasty": "唐",
+    "genre": "shi",
+    "form": "五言绝句",
+    "stanzas": [["迟日江山丽", "春风花草香", "泥融飞燕子", "沙暖睡鸳鸯"]],
+    "source": { "kind": "curriculum", "list": "yw-2022-1-6", "ordinal": 27 },
+    "tags": ["成都草堂", "春"],
+    "textVerification": {
+      "status": "verified",
+      "checkedAt": "2026-12-30",
+      "checkedAgainst": "统编版语文三年级下册；古诗文网",
+      "referenceUrl": "https://www.guwendao.net/shiwenv_e5e7911da1d2.aspx"
+    }
+  },
+  {
+    "id": "dufu-jiangpan",
+    "title": "江畔独步寻花",
+    "subtitle": "其五",
+    "author": "dufu",
+    "dynasty": "唐",
+    "genre": "shi",
+    "form": "七言绝句",
+    "stanzas": [["黄师塔前江水东", "春光懒困倚微风", "桃花一簇开无主", "可爱深红爱浅红"]],
+    "source": { "kind": "curriculum", "list": "yw-2022-1-6", "ordinal": 28 },
+    "tags": ["成都草堂", "春"],
+    "textVerification": {
+      "status": "verified",
+      "checkedAt": "2026-12-30",
+      "checkedAgainst": "统编版语文四年级下册（标题作《江畔独步寻花》，不标“其五”）；古诗文网",
+      "referenceUrl": "https://www.guwendao.net/shiwenv_85e46c4b3dbc.aspx"
+    }
+  },
+  {
+    "id": "dufu-shuxiang",
+    "title": "蜀相",
+    "author": "dufu",
+    "dynasty": "唐",
+    "genre": "shi",
+    "form": "七言律诗",
+    "stanzas": [
+      [
+        "丞相祠堂何处寻",
+        "锦官城外柏森森",
+        "映阶碧草自春色",
+        "隔叶黄鹂空好音",
+        "三顾频烦天下计",
+        "两朝开济老臣心",
+        "出师未捷身先死",
+        "长使英雄泪满襟"
+      ]
+    ],
+    "source": { "kind": "curriculum", "list": "gz-2017-scq", "ordinal": 14 },
+    "tags": ["成都草堂", "怀古"],
+    "variants": [
+      {
+        "at": "三顾频烦天下计",
+        "alt": "三顾频繁天下计",
+        "note": "教材用“频烦”，默写不得写作“频繁”"
+      }
+    ],
+    "textVerification": {
+      "status": "verified",
+      "checkedAt": "2026-12-30",
+      "checkedAgainst": "统编版高中语文选择性必修下册（电子课本）；古诗文网",
+      "referenceUrl": "https://www.guwendao.net/shiwenv_625762a4b089.aspx"
+    }
+  },
+  {
+    "id": "dufu-kezhi",
+    "title": "客至",
+    "subtitle": "喜崔明府相过",
+    "author": "dufu",
+    "dynasty": "唐",
+    "genre": "shi",
+    "form": "七言律诗",
+    "stanzas": [
+      [
+        "舍南舍北皆春水",
+        "但见群鸥日日来",
+        "花径不曾缘客扫",
+        "蓬门今始为君开",
+        "盘飧市远无兼味",
+        "樽酒家贫只旧醅",
+        "肯与邻翁相对饮",
+        "隔篱呼取尽余杯"
+      ]
+    ],
+    "source": { "kind": "curriculum", "list": "gz-2017-scq", "ordinal": 15 },
+    "tags": ["成都草堂", "待客"],
+    "textVerification": {
+      "status": "secondary-source",
+      "checkedAt": "2026-12-30",
+      "checkedAgainst": "古诗文网",
+      "referenceUrl": "https://www.guwendao.net/shiwenv_2dfd92e6cd5b.aspx"
+    }
+  },
+  {
+    "id": "dufu-denggao",
+    "title": "登高",
+    "author": "dufu",
+    "dynasty": "唐",
+    "genre": "shi",
+    "form": "七言律诗",
+    "stanzas": [
+      [
+        "风急天高猿啸哀",
+        "渚清沙白鸟飞回",
+        "无边落木萧萧下",
+        "不尽长江滚滚来",
+        "万里悲秋常作客",
+        "百年多病独登台",
+        "艰难苦恨繁霜鬓",
+        "潦倒新停浊酒杯"
+      ]
+    ],
+    "source": { "kind": "curriculum", "list": "gz-2017-scq", "ordinal": 16 },
+    "tags": ["夔州", "秋", "七律"],
+    "textVerification": {
+      "status": "secondary-source",
+      "checkedAt": "2026-12-30",
+      "checkedAgainst": "古诗文网",
+      "referenceUrl": "https://www.guwendao.net/shiwenv_eeb217f8cb2d.aspx"
+    }
+  },
+  {
+    "id": "dufu-dengyueyanglou",
+    "title": "登岳阳楼",
+    "author": "dufu",
+    "dynasty": "唐",
+    "genre": "shi",
+    "form": "五言律诗",
+    "stanzas": [
+      [
+        "昔闻洞庭水",
+        "今上岳阳楼",
+        "吴楚东南坼",
+        "乾坤日夜浮",
+        "亲朋无一字",
+        "老病有孤舟",
+        "戎马关山北",
+        "凭轩涕泗流"
+      ]
+    ],
+    "source": { "kind": "curriculum", "list": "gz-2017-scq", "ordinal": 17 },
+    "tags": ["岳阳", "漂泊"],
+    "textVerification": {
+      "status": "secondary-source",
+      "checkedAt": "2026-12-30",
+      "checkedAgainst": "古诗文网",
+      "referenceUrl": "https://www.guwendao.net/shiwenv_c05fb9a17f71.aspx"
+    }
+  }
+]

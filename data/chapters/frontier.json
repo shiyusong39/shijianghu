@@ -1,0 +1,90 @@
+{
+  "id": "frontier",
+  "kind": "theme",
+  "volume": "vol-primary",
+  "order": 1,
+  "name": "边塞章",
+  "subtitle": "秦时明月 · 大漠孤烟",
+  "summary": "边塞是唐诗里最壮阔的一章。这里收的都是课本里的一两首之作：王之涣、王翰、卢纶、李贺，连同王昌龄、王维、岑参，以及写词的范仲淹。",
+  "poets": [
+    "wangchangling",
+    "wangzhihuan",
+    "wanghan",
+    "lulun",
+    "wangwei",
+    "censhen",
+    "lihe",
+    "fanyanwen"
+  ],
+  "requires": [],
+  "stages": [
+    {
+      "id": "frontier-1",
+      "name": "关山明月",
+      "period": "盛唐",
+      "intro": "秦时明月，黄河孤城，葡萄美酒，雪夜弓刀——四首短诗，四种边塞心情。",
+      "level": "primary",
+      "poems": [
+        "wangchangling-chusai",
+        "wangzhihuan-liangzhou",
+        "wanghan-liangzhou",
+        "lulun-saixiaqu"
+      ],
+      "modes": ["next-line"],
+      "enemy": { "name": "边关斥候", "hp": 8, "attack": 1 }
+    },
+    {
+      "id": "frontier-2",
+      "name": "大漠孤烟",
+      "period": "盛唐 · 中唐",
+      "intro": "出使边塞的王维看见“大漠孤烟直”；李贺笔下的雁门，则是一片凝重的紫与红。",
+      "level": "junior",
+      "poems": ["wangwei-shizhisaishang", "lihe-yanmen"],
+      "modes": ["next-line"],
+      "enemy": { "name": "黑云压城", "hp": 8, "attack": 1 }
+    },
+    {
+      "id": "frontier-3",
+      "name": "胡天飞雪",
+      "period": "盛唐 · 天宝年间",
+      "intro": "八月飞雪，忽如春风。岑参用十八句写尽西北的奇寒，和送别的不舍。",
+      "level": "junior",
+      "poems": ["censhen-baixuege"],
+      "modes": ["next-line"],
+      "questionCount": 12,
+      "enemy": { "name": "胡天飞雪", "hp": 9, "attack": 1 }
+    },
+    {
+      "id": "frontier-4",
+      "name": "塞下秋来",
+      "period": "北宋 · 康定年间",
+      "intro": "范仲淹戍守西北，写下一首《渔家傲》。词分上下阕：上阕写景，下阕写心。",
+      "level": "junior",
+      "poems": ["fanyanwen-yujiaao"],
+      "modes": ["next-line"],
+      "enemy": { "name": "塞下孤城", "hp": 5, "attack": 1 }
+    },
+    {
+      "id": "frontier-boss",
+      "name": "对决 · 边塞群英",
+      "intro": "八位诗人同台。不仅要把句子接下去，还要认得出每一句是谁写的。",
+      "level": "junior",
+      "type": "boss",
+      "poems": [
+        "wangchangling-chusai",
+        "wangzhihuan-liangzhou",
+        "wanghan-liangzhou",
+        "lulun-saixiaqu",
+        "wangwei-shizhisaishang",
+        "lihe-yanmen",
+        "censhen-baixuege",
+        "fanyanwen-yujiaao"
+      ],
+      "modes": ["next-line", "author"],
+      "questionCount": 16,
+      "timeLimitMs": 12000,
+      "perfectWindowMs": 6000,
+      "enemy": { "name": "边塞群英", "hp": 12, "attack": 1 }
+    }
+  ]
+}
